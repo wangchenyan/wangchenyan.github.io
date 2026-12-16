@@ -8,12 +8,12 @@
     {
       "name": "ponymusic",
       "description": "An Android online music player like NetEase Cloud Music, based on Media3 and ExoPlayer",
-      "stars": 2859,
-      "forks": 502,
+      "stars": 2858,
+      "forks": 501,
       "language": "Kotlin",
       "html_url": "https://github.com/wangchenyan/ponymusic",
       "homepage": "https://juejin.cn/post/7294072229003952143",
-      "updated_at": "2026-12-14T23:36:17Z"
+      "updated_at": "2026-12-16T11:06:03Z"
     },
     {
       "name": "lrcview",
@@ -28,12 +28,12 @@
     {
       "name": "ponyexpress",
       "description": "Android express app use zxing&volley&gson&material design",
-      "stars": 274,
+      "stars": 275,
       "forks": 116,
       "language": "Java",
       "html_url": "https://github.com/wangchenyan/ponyexpress",
       "homepage": "https://juejin.im/post/6844903759059894280",
-      "updated_at": "2026-01-13T08:12:26Z"
+      "updated_at": "2026-12-16T10:24:39Z"
     },
     {
       "name": "wan-harmony",
@@ -66,5 +66,5 @@
       "updated_at": "2025-11-29T02:14:50Z"
     }
   ],
-  "updated_at": "2026-12-15T21:03:09.261Z"
+  "updated_at": "2026-12-16T13:02:58.321Z"
 }
