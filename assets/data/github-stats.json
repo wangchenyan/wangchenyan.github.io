@@ -3,7 +3,7 @@
   "public_repos": 40,
   "followers": 259,
   "following": 9,
-  "total_stars": 4747,
+  "total_stars": 4748,
   "top_repos": [
     {
       "name": "ponymusic",
@@ -19,7 +19,7 @@
       "name": "lrcview",
       "description": "Android beautiful draggable lyric view library",
       "stars": 713,
-      "forks": 119,
+      "forks": 118,
       "language": "Java",
       "html_url": "https://github.com/wangchenyan/lrcview",
       "homepage": "https://juejin.im/post/6844903759420588046",
@@ -28,12 +28,12 @@
     {
       "name": "ponyexpress",
       "description": "Android express app use zxing&volley&gson&material design",
-      "stars": 275,
+      "stars": 276,
       "forks": 116,
       "language": "Java",
       "html_url": "https://github.com/wangchenyan/ponyexpress",
       "homepage": "https://juejin.im/post/6844903759059894280",
-      "updated_at": "2026-12-16T10:24:39Z"
+      "updated_at": "2026-12-21T07:12:07Z"
     },
     {
       "name": "wan-harmony",
@@ -66,5 +66,5 @@
       "updated_at": "2026-12-16T17:48:02Z"
     }
   ],
-  "updated_at": "2026-12-20T07:27:59.919Z"
+  "updated_at": "2026-12-21T08:15:45.768Z"
 }
