@@ -3,17 +3,17 @@
   "public_repos": 40,
   "followers": 259,
   "following": 9,
-  "total_stars": 4748,
+  "total_stars": 4749,
   "top_repos": [
     {
       "name": "ponymusic",
       "description": "An Android online music player like NetEase Cloud Music, based on Media3 and ExoPlayer",
-      "stars": 2858,
+      "stars": 2859,
       "forks": 501,
       "language": "Kotlin",
       "html_url": "https://github.com/wangchenyan/ponymusic",
       "homepage": "https://juejin.cn/post/7294072229003952143",
-      "updated_at": "2026-12-19T05:06:55Z"
+      "updated_at": "2026-12-23T05:49:09Z"
     },
     {
       "name": "lrcview",
@@ -66,5 +66,5 @@
       "updated_at": "2026-12-16T17:48:02Z"
     }
   ],
-  "updated_at": "2026-12-22T08:19:40.891Z"
+  "updated_at": "2026-12-23T08:09:32.583Z"
 }
