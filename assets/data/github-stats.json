@@ -3,13 +3,13 @@
   "public_repos": 40,
   "followers": 259,
   "following": 9,
-  "total_stars": 4749,
+  "total_stars": 4748,
   "top_repos": [
     {
       "name": "ponymusic",
       "description": "An Android online music player like NetEase Cloud Music, based on Media3 and ExoPlayer",
       "stars": 2859,
-      "forks": 501,
+      "forks": 500,
       "language": "Kotlin",
       "html_url": "https://github.com/wangchenyan/ponymusic",
       "homepage": "https://juejin.cn/post/7294072229003952143",
@@ -38,12 +38,12 @@
     {
       "name": "wan-harmony",
       "description": "鸿蒙版「玩 Android」客户端",
-      "stars": 252,
+      "stars": 251,
       "forks": 54,
       "language": "TypeScript",
       "html_url": "https://github.com/wangchenyan/wan-harmony",
       "homepage": "",
-      "updated_at": "2026-12-18T09:25:13Z"
+      "updated_at": "2026-12-30T04:53:27Z"
     },
     {
       "name": "html-text",
@@ -66,5 +66,5 @@
       "updated_at": "2026-12-16T17:48:02Z"
     }
   ],
-  "updated_at": "2026-12-29T08:59:10.326Z"
+  "updated_at": "2026-12-30T08:53:06.487Z"
 }
